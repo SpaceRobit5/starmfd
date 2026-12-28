@@ -1,0 +1,2 @@
+/usr/bin/ar qc libstarmfd_core.a CMakeFiles/starmfd_core.dir/starmfd_core_autogen/mocs_compilation.cpp.o CMakeFiles/starmfd_core.dir/src/backend.cpp.o CMakeFiles/starmfd_core.dir/src/grpcclient.cpp.o CMakeFiles/starmfd_core.dir/src/scproto.cpp.o CMakeFiles/starmfd_core.dir/src/theme.cpp.o CMakeFiles/starmfd_core.dir/src/translator.cpp.o
+/usr/bin/ranlib libstarmfd_core.a
