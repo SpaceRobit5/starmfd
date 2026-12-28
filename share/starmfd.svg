@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141926"/>
+      <stop offset="100%" stop-color="#0b0e17"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5ccfe6"/>
+      <stop offset="100%" stop-color="#7aa2f7"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="22" fill="url(#bg)" stroke="#2f3b54" stroke-width="4"/>
+  <!-- Shield / telemetry outer arc segments -->
+  <path d="M 35 30 A 44 44 0 0 1 93 30" fill="none" stroke="url(#ring)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M 98 37 A 44 44 0 0 1 98 91" fill="none" stroke="#7aa2f7" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
+  <path d="M 93 98 A 44 44 0 0 1 35 98" fill="none" stroke="#5ccfe6" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  <path d="M 30 91 A 44 44 0 0 1 30 37" fill="none" stroke="#7aa2f7" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
+  <!-- Sleek spacecraft delta silhouette -->
+  <polygon points="64,34 73,57 90,77 73,74 69,89 59,89 55,74 38,77 55,57" fill="#5ccfe6" fill-opacity="0.22" stroke="#c0caf5" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="64" cy="61" r="4" fill="#5ccfe6"/>
+</svg>

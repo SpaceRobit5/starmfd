@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=StarMFD
+Name[da]=StarMFD
+Comment=Live Star Citizen telemetry multi-function display
+Comment[da]=Live Star Citizen-telemetri multifunktionsskærm
+Exec=starmfd %f
+Icon=starmfd
+Terminal=false
+Categories=Game;Utility;
+StartupWMClass=starmfd
