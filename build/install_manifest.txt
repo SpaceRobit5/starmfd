@@ -1,0 +1,4 @@
+/home/sr5/.local/bin/starmfd
+/home/sr5/.local/share/applications/starmfd.desktop
+/home/sr5/.local/share/icons/hicolor/scalable/apps/starmfd.svg
+/home/sr5/.local/share/licenses/starmfd/LICENSE

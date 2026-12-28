@@ -1,0 +1,39 @@
+Start testing: Dec 28 09:12 EST
+----------------------------------------------------------
+1/1 Testing: starmfd_tests
+1/1 Test: starmfd_tests
+Command: "/home/sr5/Work/starmfd/build/starmfd_tests"
+Directory: /home/sr5/Work/starmfd/build
+"starmfd_tests" start time: Dec 28 09:12 EST
+Output:
+----------------------------------------------------------
+********* Start testing of StarMFDTests *********
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20260810), omarchy 4.6.1
+PASS   : StarMFDTests::initTestCase()
+PASS   : StarMFDTests::protobufRoundTripAllSubframes()
+PASS   : StarMFDTests::backendSelectsModeAndCachesContractDetails()
+PASS   : StarMFDTests::backendValidatesAndPersistsSettingsAtomically()
+PASS   : StarMFDTests::grpcClientStreamsFramesAndHandlesAuth()
+PASS   : StarMFDTests::themeFallsBack()
+PASS   : StarMFDTests::themeReadsThePalette()
+PASS   : StarMFDTests::themeAsksHyprlandAgainOnlyWhenItReloads()
+PASS   : StarMFDTests::themeReachesHyprlandOnceItListens()
+PASS   : StarMFDTests::translatorFallsBackToEnglish()
+PASS   : StarMFDTests::translatorFollowsTheLanguageFile()
+PASS   : StarMFDTests::translatorSeesAFirstPick()
+PASS   : StarMFDTests::translatorPicksPluralForms()
+PASS   : StarMFDTests::englishCatalogListsEveryString()
+PASS   : StarMFDTests::catalogsMatchTheEnglishOne()
+PASS   : StarMFDTests::windowLoadsAndAnswersTheKeyboard()
+PASS   : StarMFDTests::cleanupTestCase()
+Totals: 17 passed, 0 failed, 0 skipped, 0 blacklisted, 2820ms
+********* Finished testing of StarMFDTests *********
+<end of output>
+Test time =   2.85 sec
+----------------------------------------------------------
+Test Passed.
+"starmfd_tests" end time: Dec 28 09:12 EST
+"starmfd_tests" time elapsed: 00:00:02
+----------------------------------------------------------
+
+End testing: Dec 28 09:12 EST
